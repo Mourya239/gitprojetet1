@@ -52,10 +52,19 @@
             <td>Mathematics</td>
         </tr>
 
+	<tr>
+    <td>104</td>
+    <td>Operating System Concepts</td>
+    <td>Silberschatz</td>
+    <td>Computer Science</td>
+</tr>
+
         <tr>
             <td>104</td>
             <td>Physics for Engineers</td>
-            <td>H.C. Verma</td>
+
+
+	    <td>H.C. Verma</td>
             <td>Science</td>
         </tr>
     </table>
