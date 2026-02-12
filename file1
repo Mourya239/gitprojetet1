@@ -1,0 +1,102 @@
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Simple Library</title>
+</head>
+
+<body>
+
+    <!-- Header Section -->
+    <h1 align="center">📚 City Central Library</h1>
+    <hr>
+
+    <!-- Navigation Menu -->
+    <h3>Menu</h3>
+    <ul>
+        <li><a href="#books">Available Books</a></li>
+        <li><a href="#membership">Membership Form</a></li>
+        <li><a href="#contact">Contact Us</a></li>
+    </ul>
+
+    <hr>
+
+    <!-- Books Section -->
+    <h2 id="books">Available Books</h2>
+
+    <table border="1" cellpadding="8">
+        <tr>
+            <th>Book ID</th>
+            <th>Book Name</th>
+            <th>Author</th>
+            <th>Category</th>
+        </tr>
+
+        <tr>
+            <td>101</td>
+            <td>C Programming</td>
+            <td>Dennis Ritchie</td>
+            <td>Programming</td>
+        </tr>
+
+        <tr>
+            <td>102</td>
+            <td>Data Structures</td>
+            <td>Seymour Lipschutz</td>
+            <td>Computer Science</td>
+        </tr>
+
+        <tr>
+            <td>103</td>
+            <td>Engineering Mathematics</td>
+            <td>B.S. Grewal</td>
+            <td>Mathematics</td>
+        </tr>
+
+        <tr>
+            <td>104</td>
+            <td>Physics for Engineers</td>
+            <td>H.C. Verma</td>
+            <td>Science</td>
+        </tr>
+    </table>
+
+    <hr>
+
+    <!-- Membership Form -->
+    <h2 id="membership">Library Membership Form</h2>
+
+    <form>
+        <label>Full Name:</label><br>
+        <input type="text" name="name"><br><br>
+
+        <label>Email:</label><br>
+        <input type="email" name="email"><br><br>
+
+        <label>Phone Number:</label><br>
+        <input type="text" name="phone"><br><br>
+
+        <label>Select Membership Type:</label><br>
+        <select>
+            <option>Student</option>
+            <option>Faculty</option>
+            <option>General Public</option>
+        </select><br><br>
+
+        <input type="submit" value="Register">
+    </form>
+
+    <hr>
+
+    <!-- Contact Section -->
+    <h2 id="contact">Contact Us</h2>
+    <p><b>Address:</b> 123 Main Road, Bengaluru</p>
+    <p><b>Phone:</b> +91 9876543210</p>
+    <p><b>Email:</b> library@email.com</p>
+
+    <hr>
+
+    <p align="center">© 2026 City Central Library. All Rights Reserved.</p>
+
+</body>
+</html>
+
