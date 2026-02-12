@@ -9,6 +9,13 @@
     <!-- Header Section -->
     <h1 align="center">📚 City Central Library</h1>
     <hr>
+<h2 id="membership">Membership Form</h2>
+<form>
+    Name: <input type="text" name="name"><br><br>
+    Email: <input type="email" name="email"><br><br>
+    <input type="submit" value="Register">
+</form>
+~
 
     <!-- Navigation Menu -->
     <h3>Menu</h3>
